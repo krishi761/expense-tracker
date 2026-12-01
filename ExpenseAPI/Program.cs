@@ -39,6 +39,7 @@ builder.Services.AddStackExchangeRedisCache(options =>
 });
 builder.Services.AddScoped<RedisCacheService>();
 builder.Services.AddScoped<SqlServerIdentityService>();
+builder.Services.AddScoped<IExpenseViewService, ExpenseViewService>();
 
 var allowedOrigins = builder.Configuration
 	.GetSection("Cors:AllowedOrigins")
